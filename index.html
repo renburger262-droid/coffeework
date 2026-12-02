@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f1e8" />
+    <meta name="description" content="Тихое место в Костанае. Спешелти-кофе, завтраки весь день и выпечка из собственной пекарни." />
+    <title>ТИШЕ — кофе и место для себя</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Тише — на главную">тише<span>®</span></a>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a href="#menu">Меню</a><a href="#about">О нас</a><a href="#visit">Как найти</a>
+        <a class="nav-order" href="#visit">Заглянуть к нам <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Кофейня в Костанае</p>
+          <h1 id="hero-title">Чуть медленнее.<br /><em>Чуть вкуснее.</em></h1>
+          <p class="hero-description">Кофе, который хочется растянуть. Завтраки, которые не заканчиваются в полдень. И место, где можно просто быть.</p>
+          <div class="hero-actions"><a class="button button-dark" href="#menu">Смотреть меню <span aria-hidden="true">↘</span></a><span class="open-note">Сегодня открыты<br /><strong>с 8:00 до 21:00</strong></span></div>
+          <div class="hero-stamp" aria-hidden="true"><span>slow mornings<br />good coffee<br />since 2019</span><b>✳</b></div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1400&q=85" alt="Уютный зал кофейни в мягком утреннем свете" fetchpriority="high" />
+          <div class="image-caption"><span>01 / 03</span><span>Наше любимое утро</span></div>
+        </div>
+        <a class="scroll-hint" href="#menu"><span></span> Листайте вниз</a>
+      </section>
+
+      <section class="ticker" aria-label="Что у нас есть"><div class="ticker-track"><span>кофе без спешки</span><i>✳</i><span>завтраки весь день</span><i>✳</i><span>своя пекарня</span><i>✳</i><span>кофе без спешки</span><i>✳</i><span>завтраки весь день</span><i>✳</i></div></section>
+
+      <section class="menu-section section-wrap" id="menu">
+        <div class="section-heading"><div><p class="eyebrow">Простые радости</p><h2>Сегодня <em>в меню</em></h2></div><a href="#visit" class="text-link">Полное меню в кофейне <span>↗</span></a></div>
+        <div class="menu-filters" role="group" aria-label="Фильтр меню">
+          <button class="filter-chip is-active" data-filter="all" aria-pressed="true">Всё хорошее</button><button class="filter-chip" data-filter="coffee" aria-pressed="false">Кофе</button><button class="filter-chip" data-filter="food" aria-pressed="false">Еда и выпечка</button>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card" data-category="coffee"><div class="menu-image"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80" alt="Капучино в керамической чашке" loading="lazy" /><span class="card-tag">любимчик</span></div><div class="menu-card-info"><div><h3>Флэт уайт</h3><p>Двойной эспрессо · молоко</p></div><span class="price">260 ₽</span></div></article>
+          <article class="menu-card" data-category="food"><div class="menu-image"><img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=900&q=80" alt="Тост с яйцом и зеленью на завтрак" loading="lazy" /><span class="card-tag">до 16:00</span></div><div class="menu-card-info"><div><h3>Тост с авокадо</h3><p>Хлеб на закваске · яйцо пашот</p></div><span class="price">490 ₽</span></div></article>
+          <article class="menu-card" data-category="food"><div class="menu-image"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80" alt="Свежая выпечка из собственной пекарни" loading="lazy" /><span class="card-tag">из печи</span></div><div class="menu-card-info"><div><h3>Круассан дня</h3><p>Слоёный · сливочное масло</p></div><span class="price">190 ₽</span></div></article>
+        </div>
+      </section>
+
+      <section class="manifesto" id="about">
+        <div class="manifesto-image"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85" alt="Бариста готовит кофе вручную" loading="lazy" /></div>
+        <div class="manifesto-copy"><p class="eyebrow">Не только про кофе</p><h2>У каждого дня<br />есть <em>свой ритм.</em></h2><p>Мы верим, что хорошее место не торопит. Поэтому варим кофе из зёрен небольших ферм, печём хлеб каждое утро и оставляем побольше времени для разговоров.</p><a class="text-link" href="#visit">Найти свой столик <span>↗</span></a><div class="manifesto-mark" aria-hidden="true">т.</div></div>
+      </section>
+
+      <section class="quote-section"><span class="quote-mark" aria-hidden="true">“</span><blockquote>«Как будто кто-то нажал<br />на паузу. Только приятную».</blockquote><p>— Маша, наша постоянная гостья</p><div class="quote-dots" aria-hidden="true"><i></i><i></i><i></i></div></section>
+
+      <section class="visit-section" id="visit"><div class="visit-copy"><p class="eyebrow">Мы здесь каждый день</p><h2>Будем <em>ждать.</em></h2><p class="address">Костанай, Казахстан<br />Центр города · будем рады видеть вас</p><div class="visit-meta"><div><span>Каждый день</span><strong>08:00 — 21:00</strong></div><div><span>Город</span><strong>Костанай</strong></div></div><a class="button button-dark" href="https://yandex.ru/maps/?text=Костанай%2C%20кофейня%20Тише" target="_blank" rel="noreferrer">Построить маршрут <span aria-hidden="true">↗</span></a></div><div class="visit-image"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=85" alt="Фасад и столики кофейни у окна" loading="lazy" /><span class="map-pin" aria-hidden="true">т.</span></div></section>
+    </main>
+
+    <footer class="site-footer"><a class="wordmark footer-logo" href="#top">тише<span>®</span></a><p>Хороший кофе. Хорошее место.<br />Костанай, с любовью.</p><div class="footer-links"><a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://t.me" target="_blank" rel="noreferrer">Telegram ↗</a></div><span class="copyright">© 2026 · Тише</span></footer>
+  </body>
+</html>
